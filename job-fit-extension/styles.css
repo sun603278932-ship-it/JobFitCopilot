@@ -1,0 +1,95 @@
+/* General body */
+body {
+  margin: 0;
+  padding: 16px;
+  background: #f9fafb;
+  color: #111827;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 16px; /* base font size bigger */
+}
+
+.hidden {
+  display: none;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+header h2 {
+  font-size: 20px; /* bigger header */
+  font-weight: 700;
+}
+
+#status {
+  font-size: 16px;
+  color: #6b7280; /* muted */
+}
+
+/* Fit summary */
+#fit-summary {
+  margin-bottom: 16px;
+}
+
+.fit-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  font-size: 16px; /* increase row text */
+}
+
+.fit-badge {
+  padding: 6px 12px;
+  border-radius: 8px;
+  color: white;
+  font-weight: bold;
+  font-size: 15px; /* bigger badge */
+}
+
+/* Grid for skills */
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.grid h4 {
+  font-size: 17px; /* bigger section headers */
+  margin-bottom: 8px;
+}
+
+/* Lists */
+ul {
+  padding-left: 18px;
+  font-size: 16px; /* bigger list text */
+}
+
+/* Red flags */
+.flag {
+  background: #fee2e2;
+  color: #991b1b;
+  padding: 8px 12px;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  font-size: 16px; /* bigger flag text */
+  font-weight: 600;
+}
+
+/* AI Summary */
+#summaryText {
+  font-size: 16px; /* bigger summary text */
+  line-height: 1.5;
+}
+
+/* Optional: increase spacing for clarity */
+section {
+  background: white;
+  padding: 16px;
+  border-radius: 10px;
+  margin-bottom: 16px;
+}
