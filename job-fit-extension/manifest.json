@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Job Fit Copilot",
+  "description": "Instant job fit analysis using your CV",
+  "version": "0.1",
+  "permissions": ["activeTab", "scripting", "sidePanel"],
+  "host_permissions": [
+    "https://www.linkedin.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "side_panel": {
+    "default_path": "panel.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.linkedin.com/jobs/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
